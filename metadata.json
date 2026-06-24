@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Costos de Gominolas",
+  "description": "Sistema cerrado y móvil de control de costos, compras, recetas y presentaciones para la fabricación de gominolas, con convertidor integrado y protección por PIN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

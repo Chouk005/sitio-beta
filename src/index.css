@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-bento-bg: #FAF9F6;
+  --color-bento-pink: #FF5E89;
+  --color-bento-pink-hover: #E04870;
+  --color-bento-pink-light: #FFEBF0;
+  --color-bento-mint: #35C759;
+  --color-bento-mint-dark: #0A5520;
+  --color-bento-dark: #16151C;
+  --color-bento-gray-text: #5A5863;
+  --color-bento-gray-muted: #8D8B96;
+  --color-bento-border: #ECEAE3;
+  --color-bento-pill-bg: #F2EFFB;
+}
+
+body {
+  background-color: #FAF9F6;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #16151C;
+}
+
+/* Typography mappings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+.font-display {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Custom bento helper classes to apply across the app */
+.bento-card {
+  background: white;
+  border-radius: 24px;
+  border: 1px solid #ECEAE3;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px -2px rgba(90, 88, 99, 0.03), 0 2px 6px -1px rgba(90, 88, 99, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  box-shadow: 0 16px 32px -4px rgba(90, 88, 99, 0.08), 0 4px 12px -2px rgba(90, 88, 99, 0.04);
+  border-color: #D3D1C8;
+  transform: translateY(-2px);
+}
+
+.bento-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #8D8B96;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-bento-pink {
+  background: #FF5E89;
+  color: white;
+  border-radius: 16px;
+  padding: 10px 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(255, 94, 137, 0.2);
+}
+.btn-bento-pink:hover {
+  background: #E04870;
+  transform: translateY(-1.5px);
+  box-shadow: 0 6px 16px rgba(255, 94, 137, 0.3);
+}
+.btn-bento-pink:active {
+  transform: translateY(0.5px);
+}
+
+.btn-bento-mint {
+  background: #35C759;
+  color: white;
+  border-radius: 16px;
+  padding: 10px 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(53, 199, 89, 0.15);
+}
+.btn-bento-mint:hover {
+  background: #2EB14E;
+  transform: translateY(-1.5px);
+  box-shadow: 0 6px 16px rgba(53, 199, 89, 0.25);
+}
+.btn-bento-mint:active {
+  transform: translateY(0.5px);
+}
+
+.bento-stat-val {
+  font-family: 'Outfit', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  color: #16151C;
+  letter-spacing: -1.5px;
+  line-height: 1;
+}
+
+.bento-pill {
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #F2EFFB;
+  color: #5A5863;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(22, 21, 28, 0.03);
+}
+
+.bento-step-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  background: #ECEAE3;
+  color: #8D8B96;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bento-step-dot.active {
+  background: #FF5E89;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(255, 94, 137, 0.25);
+}
+
+.bento-step-line {
+  flex: 1;
+  height: 2px;
+  background: #ECEAE3;
+  margin: 0 10px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bento-step-line.active {
+  background: #FF5E89;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ECEAE3;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D3D1C8;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
